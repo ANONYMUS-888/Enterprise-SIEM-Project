@@ -1,9 +1,9 @@
-# Infrastructure & Network Management
+# Security Monitoring, Log Telemetry & Infrastructure Lab
 
 ## 📌 Executive Summary
-Junior Systems Administrator & IT Support professional with a strong foundation in Windows Active Directory, network routing, and infrastructure monitoring. Experienced in building on-premise and cloud telemetry pipelines, automating administrative tasks with Python, and implementing secure network architectures.
+Aspiring Junior SOC Analyst with a strong foundation in Windows Active Directory, network protocols, and security monitoring. Experienced in building centralized on-premise and cloud log telemetry pipelines, investigating security events, and automating log analysis and administrative tasks with Python and PowerShell.
 
-This repository documents my hands-on experience engineering enterprise IT infrastructure, Active Directory domain services, and centralized log telemetry pipelines. It features a multi-node Windows AD and Splunk architecture, hybrid cloud monitoring with Azure Sentinel, and custom Python and PowerShell automation tools designed to streamline systems management, log analysis, and administrative workflows.
+This repository documents my hands-on home lab focused on security monitoring, incident triage, and enterprise infrastructure. It features a multi-node Windows Active Directory and Splunk architecture, hybrid cloud SIEM monitoring with Microsoft Sentinel, and custom Python and PowerShell scripts designed to streamline log parsing, alert triage, and system diagnostics.
 
 **Certifications:**
 * 🏆 CompTIA A+ (Core 1 & Core 2)
