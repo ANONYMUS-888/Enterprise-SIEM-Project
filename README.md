@@ -8,7 +8,6 @@ This repository documents my hands-on home lab focused on security monitoring, i
 **Certifications:**
 * 🏆 CompTIA A+ (Core 1 & Core 2)
 * 🏆 Google Cybersecurity Professional Certificate
-* 📚 GED - High School Equivalency Diploma (Pending)
 
 ---
 
