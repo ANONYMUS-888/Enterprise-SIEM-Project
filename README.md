@@ -1,7 +1,7 @@
 # Security Monitoring, Log Telemetry & Infrastructure Lab
 
 ## 📌 Executive Summary
-Aspiring Junior SOC Analyst with a strong foundation in Windows Active Directory, network protocols, and security monitoring. Experienced in building centralized on-premise and cloud log telemetry pipelines, investigating security events, and automating log analysis and administrative tasks with Python and PowerShell.
+Aspiring IT Infrastructure & Security Specialist with a strong foundation in Windows Active Directory, endpoint troubleshooting, network protocols, and system monitoring.
 
 This repository documents my hands-on home lab focused on security monitoring, incident triage, and enterprise infrastructure. It features a multi-node Windows Active Directory and Splunk architecture, hybrid cloud SIEM monitoring with Microsoft Sentinel, and custom Python and PowerShell scripts designed to streamline log parsing, alert triage, and system diagnostics.
 
